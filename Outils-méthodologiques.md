@@ -1,7 +1,7 @@
 ## Méthodes agiles :
 ### SCRUM : 
 * Product Owner : Jean-Yves Tigli
-* SCRUM Master  : Herrick WOLBER
+* SCRUM Master  : Herrick Wolber
 * Développeurs  : Toute l'équipe
 
 ### Sprint :
