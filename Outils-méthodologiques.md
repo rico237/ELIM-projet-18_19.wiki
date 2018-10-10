@@ -4,7 +4,7 @@
 * SCRUM Master  : Herrick Wolber
 * Développeurs  : Toute l'équipe
 
-### Sprint :
+### Méthode Kanban :
 Les sprints du projet sont définis de la manière suivante : 
 * A faire :     
 L'ensemble des taches à réaliser pour le sprint
