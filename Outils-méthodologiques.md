@@ -16,5 +16,5 @@ Permet de tester les différentes réalisations effectuées.
 L'ensemble des tâches dont le développement est fini.
 
 ### Visualisation : 
-L'ensemble des sprints et le backlog peuvent être consulté ici :      
+L'ensemble des sprints peuvent être consulté ici :      
 [Lien vers la page "projects" du github](https://github.com/rico237/ELIM-projet-18_19/projects)
