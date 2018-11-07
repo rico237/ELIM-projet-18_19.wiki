@@ -17,7 +17,7 @@ D'autres informations peuvent être collectés tel que le type de promotions (ca
 ***
 
 ### Stockage
-Le stockage des données se fera par une solution open source de Backend As A Service : [Parse Plateform](http://parseplatform.org) hébergé sur [heroku](https://www.heroku.com/).  
+Le stockage des données se fera par une solution open source de Backend As A Service : [Parse Plateform](https://parseplatform.org/#sdks) hébergé sur [heroku](https://www.heroku.com/).  
 La solution Parse nous permet d'avoir un accès multi plateforme au données stockés dans une base de données NoSQL via MongoDB.  
 Le serveur Parse est un serveur NodeJS classique avec une liste de fonctions déjà crées pour envoyer ou lire les données stockés.  
 Elle possède l'avantage d'avoir des SDK pour tout type de plateforme (JavaScript, Android, iOs, etc.) et une documentation bien rédigé.
