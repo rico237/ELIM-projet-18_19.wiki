@@ -1,6 +1,5 @@
-# Reminder
-## Soit le premier notifié des promotions près de chez toi qui n'intéresse que toi !
-**Reminder** est une application qui permet de prévenir l'utilisateur des promotions près de chez lui chez les commerçants ayant le plus d'intérêt grâce à ses déplacements journaliers.
+# Adviser
+## L'application adviser permet aux utilisateurs de trouver des produits similaires à ceux qu'ils ont pris en photo et leur propose une liste de commerces environnants qui vendent le produit cherché.
 
 Equipe du projet :  
 * WOLBER Herrick
