@@ -1,5 +1,5 @@
 # Adviser
-## L'application adviser permet aux utilisateurs de trouver des produits similaires à ceux qu'ils ont pris en photo et leur propose une liste de commerces environnants qui vendent le produit cherché.
+ L'application **adviser** permet aux utilisateurs de trouver des produits similaires à ceux qu'ils ont pris en photo et leur propose une liste de commerces environnants qui vendent le produit cherché.
 
 Equipe du projet :  
 * WOLBER Herrick
