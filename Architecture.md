@@ -4,13 +4,12 @@
 
 ***
 
-L'application se veut d'afficher une liste de promotions à l'utilisateur afin de lui permettre de faire des économies. Avec le temps l'application se veut de n'afficher qu'une liste pertinente de promotions en fonction des lieux favoris de consommation de l'utilisateur. C'est à dire qu'avec le temps, l'application se veut capable d'identifier les lieux favoris d'un utilisateur et le notifier des promotions associer à ces lieux.
+
+
+L'application se veut d'afficher une liste de commerces environnants en fonction de l'image d'un produit pris en photo par l'utilisateur. 
+Pour ce faire, elle renvoie l'image capturé au serveur qui va utiliser l'api tensorflow de google qui regroupe un grand nombre de modele et d'algorithme de machine learning et de deep learning 
     
 
-Pour ce faire, notre application devra récupérer la position GPS de l'utilisateur sur X temps, faire la moyenne de ces positions et stocker cette position dans notre base de donné avec un label. Ce label est obtenu grâce à l'API Google Places (Api nous permettant de récupérer une liste de lieux en fonction de coordonnées GPS).
-
-
-D'autres informations peuvent être collectés tel que le type de promotions (catégorie du produit, commerce associé à cette promotion, ...) afin de proposer des promotions plus pertinente en fonction de son historique de navigation dans l'app. 
 
 ## Stockage & traitement des informations
 
