@@ -1,12 +1,9 @@
-**Titre d'appel:** Reminder 
+**Titre d'appel:** Adviser 
 ***
 
-**Titre du produit:** Proposer le meilleur commerçant     
+**Titre du produit:** Proposer des commerces environnants     
 **Scenario**    
-Bob consulte l'application "Reminder" pour voir les promotions près de chez lui.  
-Au fur et à mesure du temps, l'application récupère la position de Bob et la compare avec les endroits par lesquels il est précédemment passé.  
-Si on remarque que Bob a tendance à fréquenter un endroit particulier, on enregistrera cette position pour mieux apprendre sur le comportement de Bob et lui proposer des promotions pertinentes associé à ce commerce.  
-L'application offrira ainsi à Bob une liste des promotions pratiqués par ces commerces !    
+Bob vient de déménager dans une nouvelle ville, il souhaite faire ses courses mais ne connait pas les commerces environnants qui proposent les produits qu'il cherche. Il consulte alors l'application adviser et prend en photo quelques produits qu'il souhaite acheter d'un vieux catalogue et lance la recherche. Grace à un système de reconnaissance d'images l'application compare le produit pris en photo avec la liste de produits similaires presents dans une base données et lui propose selon sa position GPS, tous les commerces environnants qui proposent l'article désiré.    
 
 
 **STORYBOARD**  
