@@ -1,9 +1,8 @@
 # Adviser
- L'application **adviser** permet aux utilisateurs de trouver des produits similaires à ceux qu'ils ont pris en photo et leur propose une liste de commerces environnants qui vendent le produit cherché.
+ L'application **adviser** permet aux utilisateurs de prendre en photo des produits et affiche sur une map la position des commerces qui proposent des articles similaires ainsi que la photo de l'article potentiellement intéressant pour l'utilisateur. Ces photos ont été prises dans différents magasins par différents utilisateurs.
 
 Equipe du projet :  
 * WOLBER Herrick
-* HAJJI Amine
 * BOUARROUJ Ines
 
 ### Menu
